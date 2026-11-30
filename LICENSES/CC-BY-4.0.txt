@@ -1,0 +1,12 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+This license applies to the authors' original documentation and original
+experiment-result materials in this repository, only to the extent that the
+authors hold the rights necessary to license those materials.
+
+License deed: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party materials, external dependencies, and the UCI Taxi Service
+Trajectory dataset are NOT relicensed by this notice. Their respective
+license terms and conditions continue to apply.
