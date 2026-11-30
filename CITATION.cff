@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the code or result artifacts, please cite this reproducibility package and the associated manuscript."
+title: "Reproducibility Artifacts for Joint Contribution-Bound Calibration (CJCA)"
+version: 1.0.0
+authors:
+  - family-names: Zhang
+    given-names: Yongxiong
+    orcid: "https://orcid.org/0000-0003-0558-3658"
+    affiliation: "College of Computer Science and Technology, Guizhou University"
+  - family-names: Long
+    given-names: Shigong
+    orcid: "https://orcid.org/0000-0003-2674-4000"
+    affiliation: "College of Computer Science and Technology, Guizhou University"
+keywords:
+  - differential privacy
+  - trajectory data
+  - traffic statistics
+  - workload-aware allocation
+  - CJCA
