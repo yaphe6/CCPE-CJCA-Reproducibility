@@ -63,14 +63,16 @@ The V4.2 extension retains the three radial tiers and frozen CJCA caps and chang
 
 ## Citation and public deposit status
 
-This is a **deposit-ready package snapshot**, not yet a public repository record. No GitHub repository URL or Zenodo DOI has been minted in this package. A DOI must not be invented or cited before Zenodo (or another DOI-issuing repository) has actually published the deposit.
+The public GitHub repository is available at:
+https://github.com/yaphe6/CCPE-CJCA-Reproducibility
 
-After both authors approve public release and select a code/data license:
-1. publish the source repository on GitHub (or another public Git host);
-2. deposit a versioned release in Zenodo;
-3. obtain the actual DOI and public landing-page URL;
-4. replace the pending repository sentence in the manuscript with those verified identifiers.
+The version-specific Zenodo DOI for v1.0.0 has **not yet been minted**. Do not cite or invent a DOI until Zenodo has processed and published the release. After publication, the actual DOI and record URL should be added to the manuscript.
 
 ## License
 
-No license has been assigned in this snapshot. The authors must select and approve a license before public release. Do not assume that the code or result files are MIT-, Apache-, or CC-licensed merely because they are included here.
+This is a mixed-license package:
+- **MIT License:** the authors' original source-code files and executable scripts under `source/ccpe_experiment_project/`, only to the extent the authors hold the necessary rights.
+- **CC BY 4.0:** the authors' original documentation and original experiment-result materials, only to the extent the authors hold the necessary rights.
+- The UCI dataset, external dependencies, and other third-party materials are excluded and retain their own terms.
+
+See `LICENSES.md` and the files in `LICENSES/`. In the Zenodo record, declare both licenses using the multiple-license option. Do not apply either license to excluded third-party materials.
