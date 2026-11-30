@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use the code or result artifacts, please cite this reproducibility package and the associated manuscript."
 title: "Reproducibility Artifacts for Joint Contribution-Bound Calibration (CJCA)"
 version: 1.0.0
+repository-code: "https://github.com/yaphe6/CCPE-CJCA-Reproducibility"
 authors:
   - family-names: Zhang
     given-names: Yongxiong
